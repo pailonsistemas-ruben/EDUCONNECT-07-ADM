@@ -1,0 +1,467 @@
+{
+  "academia": {
+    "nombre": "EduConnectRubén",
+    "nombreCompleto": "Academia Educativa «EduConnectRubén»",
+    "autor": "Prof. Rubén Condori Lazo",
+    "pais": "Bolivia",
+    "edicion": "Edición Oficial 2026–2027",
+    "estandar": "v22.2",
+    "portalUrl": "https://educonnectruben-portal.netlify.app/#carreras",
+    "promptsAppUrl": "https://prompts-notebook-lm-p0zl.netlify.app/"
+  },
+  "carrera": {
+    "numero": "07",
+    "codigo": "ADM",
+    "nombre": "Secretariado Ejecutivo y Oficina Digital",
+    "emoji": "🗂️",
+    "enfoque": "Redacción comercial, Word/Docs y PDF profesionales, archivo digital, atención al cliente, agenda y gestión de oficina.",
+    "salida": "Secretariado, asistencia administrativa virtual/presencial y elaboración de documentos.",
+    "nota": "Confidencialidad de documentos y trato respetuoso al público.",
+    "completados": 0,
+    "totalModulos": 20,
+    "driveUrl": "https://drive.google.com/drive/folders/1Gqjrlx9PoDMB2cSYQlm2D8f-pMkAstyL",
+    "mallaPdf": "https://drive.google.com/file/d/1vesyUVexaGK1U0dVT3SOQsSKRYhMd2II/view",
+    "mallaDoc": "https://docs.google.com/document/d/1g1HNbmbjxEBgxT1T6m3jlRFi4LeDIBf5RTfzqFwIrMo/edit",
+    "area": {
+      "id": "B",
+      "titulo": "Área B",
+      "nombre": "Negocios y Educación",
+      "color": "#B7790A",
+      "dark": "#7C4E04",
+      "soft": "rgba(183, 121, 10, 0.14)",
+      "border": "rgba(251, 191, 36, 0.42)",
+      "glow": "#FBBF24",
+      "emoji": "📊"
+    }
+  },
+  "semestres": [
+    {
+      "numero": 1,
+      "titulo": "Semestre 1 — Nivel Técnico Básico",
+      "driveUrl": "https://drive.google.com/drive/folders/1mQJOydEmASc7d5tAul0765KFpxcnqtNo",
+      "modulos": [
+        {
+          "numero": 1,
+          "localNum": 1,
+          "semestre": 1,
+          "titulo": "Rol de Oficina",
+          "label": "Módulo 1: Rol de Oficina",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1mQJOydEmASc7d5tAul0765KFpxcnqtNo",
+          "temas": [
+            "ADM-S1-M1-T1: Funciones del Secretariado Actual",
+            "ADM-S1-M1-T2: Ética, Discreción y Puntualidad",
+            "ADM-S1-M1-T3: Comunicación Asertiva en Oficina",
+            "ADM-S1-M1-T4: Organizar tu Espacio de Trabajo"
+          ]
+        },
+        {
+          "numero": 2,
+          "localNum": 2,
+          "semestre": 1,
+          "titulo": "Atención al Cliente",
+          "label": "Módulo 2: Atención al Cliente",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1mQJOydEmASc7d5tAul0765KFpxcnqtNo",
+          "temas": [
+            "ADM-S1-M2-T1: Protocolos de Recepción y Saludo",
+            "ADM-S1-M2-T2: Atención Telefónica Profesional",
+            "ADM-S1-M2-T3: Mensajería Formal por WhatsApp",
+            "ADM-S1-M2-T4: Manejo Calmado de Reclamos"
+          ]
+        },
+        {
+          "numero": 3,
+          "localNum": 3,
+          "semestre": 1,
+          "titulo": "Redacción Comercial",
+          "label": "Módulo 3: Redacción Comercial",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1mQJOydEmASc7d5tAul0765KFpxcnqtNo",
+          "temas": [
+            "ADM-S1-M3-T1: Ortografía y Claridad Práctica",
+            "ADM-S1-M3-T2: Estructura de Carta y Solicitud",
+            "ADM-S1-M3-T3: Memorandos, Actas y Circulares",
+            "ADM-S1-M3-T4: Correos Corporativos Efectivos"
+          ]
+        },
+        {
+          "numero": 4,
+          "localNum": 4,
+          "semestre": 1,
+          "titulo": "Ortografía y Estilo",
+          "label": "Módulo 4: Ortografía y Estilo",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1mQJOydEmASc7d5tAul0765KFpxcnqtNo",
+          "temas": [
+            "ADM-S1-M4-T1: Tildes y Signos de Puntuación",
+            "ADM-S1-M4-T2: Evitar Muletillas y Redundancias",
+            "ADM-S1-M4-T3: Adaptar Tono: Formal vs. Cercano",
+            "ADM-S1-M4-T4: Checklist Antes de Enviar"
+          ]
+        },
+        {
+          "numero": 5,
+          "localNum": 5,
+          "semestre": 1,
+          "titulo": "Módulo Integrador",
+          "label": "Módulo 5: Módulo Integrador",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1mQJOydEmASc7d5tAul0765KFpxcnqtNo",
+          "temas": [
+            "ADM-S1-M5-T1: Armar Kit de 5 Documentos Tipo",
+            "ADM-S1-M5-T2: Registro de Correspondencia",
+            "ADM-S1-M5-T3: Evaluación de Atención Simulada",
+            "ADM-S1-M5-T4: Proyecto Integrador Básico (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Semestre 2 — Nivel Técnico Auxiliar",
+      "driveUrl": "https://drive.google.com/drive/folders/18auYOuUOYk3VNqf5tuz8vHeTV4c6AX21",
+      "modulos": [
+        {
+          "numero": 6,
+          "localNum": 1,
+          "semestre": 2,
+          "titulo": "Word y Docs Pro",
+          "label": "Módulo 6: Word y Docs Pro",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/18auYOuUOYk3VNqf5tuz8vHeTV4c6AX21",
+          "temas": [
+            "ADM-S2-M1-T1: Estilos, Márgenes y Encabezados",
+            "ADM-S2-M1-T2: Tablas Limpias y Combinación",
+            "ADM-S2-M1-T3: Índice Automático y Numeración",
+            "ADM-S2-M1-T4: Plantillas con Membrete Oficial"
+          ]
+        },
+        {
+          "numero": 7,
+          "localNum": 2,
+          "semestre": 2,
+          "titulo": "Archivos PDF Pro",
+          "label": "Módulo 7: Archivos PDF Pro",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/18auYOuUOYk3VNqf5tuz8vHeTV4c6AX21",
+          "temas": [
+            "ADM-S2-M2-T1: DOCX vs. PDF: Cuándo Usar Cada",
+            "ADM-S2-M2-T2: Unir, Dividir y Reducir Peso PDF",
+            "ADM-S2-M2-T3: Revisión Visual Antes de Imprimir",
+            "ADM-S2-M2-T4: Formularios y Firmas Digitales"
+          ]
+        },
+        {
+          "numero": 8,
+          "localNum": 3,
+          "semestre": 2,
+          "titulo": "Hojas de Oficina",
+          "label": "Módulo 8: Hojas de Oficina",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/18auYOuUOYk3VNqf5tuz8vHeTV4c6AX21",
+          "temas": [
+            "ADM-S2-M3-T1: Registro de Gastos e Inventarios",
+            "ADM-S2-M3-T2: Fórmulas SUMA, PROMEDIO y SI",
+            "ADM-S2-M3-T3: Filtros, Orden y Formato Limpio",
+            "ADM-S2-M3-T4: Cotizaciones Simples en Bs."
+          ]
+        },
+        {
+          "numero": 9,
+          "localNum": 4,
+          "semestre": 2,
+          "titulo": "Presentaciones Claras",
+          "label": "Módulo 9: Presentaciones Claras",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/18auYOuUOYk3VNqf5tuz8vHeTV4c6AX21",
+          "temas": [
+            "ADM-S2-M4-T1: Regla 1 Idea por Diapositiva",
+            "ADM-S2-M4-T2: Gráficos y Tablas Legibles",
+            "ADM-S2-M4-T3: Notas de Orador y Exportación PDF",
+            "ADM-S2-M4-T4: Presentación de Informe Mensual"
+          ]
+        },
+        {
+          "numero": 10,
+          "localNum": 5,
+          "semestre": 2,
+          "titulo": "Kit Documental Real",
+          "label": "Módulo 10: Kit Documental Real",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/18auYOuUOYk3VNqf5tuz8vHeTV4c6AX21",
+          "temas": [
+            "ADM-S2-M5-T1: Armar Carpeta de Reunión Completa",
+            "ADM-S2-M5-T2: Entrega por Correo y Nube",
+            "ADM-S2-M5-T3: Control de Versiones de Archivos",
+            "ADM-S2-M5-T4: Proyecto Integrador Auxiliar (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titulo": "Semestre 3 — Nivel Técnico Medio I",
+      "driveUrl": "https://drive.google.com/drive/folders/15sNifrCzqh3ucrHfYPF08tuVzyTMuJLa",
+      "modulos": [
+        {
+          "numero": 11,
+          "localNum": 1,
+          "semestre": 3,
+          "titulo": "Archivo y Nube",
+          "label": "Módulo 11: Archivo y Nube",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/15sNifrCzqh3ucrHfYPF08tuVzyTMuJLa",
+          "temas": [
+            "ADM-S3-M1-T1: Clasificación y Nomenclatura Útil",
+            "ADM-S3-M1-T2: Carpetas y Permisos en Drive",
+            "ADM-S3-M1-T3: Digitalizar y Respaldar Papeles",
+            "ADM-S3-M1-T4: Retención y Resguardo Seguro"
+          ]
+        },
+        {
+          "numero": 12,
+          "localNum": 2,
+          "semestre": 3,
+          "titulo": "Agenda y Reuniones",
+          "label": "Módulo 12: Agenda y Reuniones",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/15sNifrCzqh3ucrHfYPF08tuVzyTMuJLa",
+          "temas": [
+            "ADM-S3-M2-T1: Google Calendar y Recordatorios",
+            "ADM-S3-M2-T2: Preparar Agenda Antes de Reunir",
+            "ADM-S3-M2-T3: Redacción de Actas y Acuerdos",
+            "ADM-S3-M2-T4: Reuniones por Zoom o Meet"
+          ]
+        },
+        {
+          "numero": 13,
+          "localNum": 3,
+          "semestre": 3,
+          "titulo": "Trámites y Proveedores",
+          "label": "Módulo 13: Trámites y Proveedores",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/15sNifrCzqh3ucrHfYPF08tuVzyTMuJLa",
+          "temas": [
+            "ADM-S3-M3-T1: Solicitud de Cotizaciones en Bs.",
+            "ADM-S3-M3-T2: Cuadro Comparativo de Proveedores",
+            "ADM-S3-M3-T3: Seguimiento de Órdenes y Pagos",
+            "ADM-S3-M3-T4: Archivo de Contratos y Pólizas"
+          ]
+        },
+        {
+          "numero": 14,
+          "localNum": 4,
+          "semestre": 3,
+          "titulo": "Eventos y Protocolo",
+          "label": "Módulo 14: Eventos y Protocolo",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/15sNifrCzqh3ucrHfYPF08tuVzyTMuJLa",
+          "temas": [
+            "ADM-S3-M4-T1: Cronograma y Lista de Invitados",
+            "ADM-S3-M4-T2: Confirmaciones y Acreditación",
+            "ADM-S3-M4-T3: Logística de Sala, Sonido y Café",
+            "ADM-S3-M4-T4: Informe y Fotos Post-Evento"
+          ]
+        },
+        {
+          "numero": 15,
+          "localNum": 5,
+          "semestre": 3,
+          "titulo": "Gestión de Oficina",
+          "label": "Módulo 15: Gestión de Oficina",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/15sNifrCzqh3ucrHfYPF08tuVzyTMuJLa",
+          "temas": [
+            "ADM-S3-M5-T1: Tablero Simple de Tareas (Kanban)",
+            "ADM-S3-M5-T2: Reportes Semanales de Avance",
+            "ADM-S3-M5-T3: Resolución de Imprevistos",
+            "ADM-S3-M5-T4: Proyecto Integrador Medio I (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titulo": "Semestre 4 — Nivel Técnico Medio II",
+      "driveUrl": "https://drive.google.com/drive/folders/1ruZzkjHLQLcNqhD64qOjjDjTgMXNIOEJ",
+      "modulos": [
+        {
+          "numero": 16,
+          "localNum": 1,
+          "semestre": 4,
+          "titulo": "Oficina Virtual y IA",
+          "label": "Módulo 16: Oficina Virtual y IA",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1ruZzkjHLQLcNqhD64qOjjDjTgMXNIOEJ",
+          "temas": [
+            "ADM-S4-M1-T1: Trabajo Remoto y Comunicación",
+            "ADM-S4-M1-T2: Resumir y Redactar Borradores IA",
+            "ADM-S4-M1-T3: Privacidad: Qué NO Subir a la IA",
+            "ADM-S4-M1-T4: Automatizar Respuestas Frecuentes"
+          ]
+        },
+        {
+          "numero": 17,
+          "localNum": 2,
+          "semestre": 4,
+          "titulo": "Caja y Compras Pyme",
+          "label": "Módulo 17: Caja y Compras Pyme",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1ruZzkjHLQLcNqhD64qOjjDjTgMXNIOEJ",
+          "temas": [
+            "ADM-S4-M2-T1: Caja Chica y Rendición de Cuentas",
+            "ADM-S4-M2-T2: Recibos, Notas y Respaldos",
+            "ADM-S4-M2-T3: Flujo Básico Mensual en Bs.",
+            "ADM-S4-M2-T4: Informe para Jefatura o Gerencia"
+          ]
+        },
+        {
+          "numero": 18,
+          "localNum": 3,
+          "semestre": 4,
+          "titulo": "Marca y Currículum",
+          "label": "Módulo 18: Marca y Currículum",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1ruZzkjHLQLcNqhD64qOjjDjTgMXNIOEJ",
+          "temas": [
+            "ADM-S4-M3-T1: Armar un CV Claro en 1 Página",
+            "ADM-S4-M3-T2: Carta de Presentación Efectiva",
+            "ADM-S4-M3-T3: Perfil Profesional y Portafolio",
+            "ADM-S4-M3-T4: Preparación para Entrevistas"
+          ]
+        },
+        {
+          "numero": 19,
+          "localNum": 4,
+          "semestre": 4,
+          "titulo": "Asistencia Freelance",
+          "label": "Módulo 19: Asistencia Freelance",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1ruZzkjHLQLcNqhD64qOjjDjTgMXNIOEJ",
+          "temas": [
+            "ADM-S4-M4-T1: Paquetes de Asistente Virtual",
+            "ADM-S4-M4-T2: Cómo Cobrar por Hora o Mes (Bs.)",
+            "ADM-S4-M4-T3: Contratos de Confidencialidad",
+            "ADM-S4-M4-T4: Buscar Primeros Clientes Locales"
+          ]
+        },
+        {
+          "numero": 20,
+          "localNum": 5,
+          "semestre": 4,
+          "titulo": "Simulacro y Egreso",
+          "label": "Módulo 20: Simulacro y Egreso",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1ruZzkjHLQLcNqhD64qOjjDjTgMXNIOEJ",
+          "temas": [
+            "ADM-S4-M5-T1: Dossier Ejecutivo de Prácticas",
+            "ADM-S4-M5-T2: Simulación de Jornada Real",
+            "ADM-S4-M5-T3: Evaluación Integral de Competencias",
+            "ADM-S4-M5-T4: Proyecto Final y Defensa (100 pts)"
+          ]
+        }
+      ]
+    }
+  ]
+}
